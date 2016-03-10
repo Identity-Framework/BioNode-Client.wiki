@@ -20,6 +20,9 @@ We have two Docker containers, one for the client/web application and one for th
 Each container will have an associated dockerfile which other developers/testers may simply run to build the disposable containers running the respective services.
 
 ### Running Docker container for development or testing:
+#### Make sure you've installed Docker!
+- You can do this on linux systems with `sudo apt-get install docker`.
+
 #### Client Container
 1. navigate to the `dev/clientcontainer/` directory of the source repo.
 2. Now that you are there you should execute `docker build -t Dockerfile .` which will build the docker image.
