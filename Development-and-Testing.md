@@ -25,7 +25,7 @@ Each container will have an associated dockerfile which other developers/testers
 
 #### Client Container
 1. navigate to the `dev/clientcontainer/` directory of the source repo.
-2. Now that you are there you should execute `docker build -t Dockerfile .` which will build the docker image.
+2. Now that you are there you should execute `docker build -t <imagename> .` which will build the docker image.
 3. Now the docker image should have the BioNode client source code in it.
 4. Run the container by executing the following `sudo docker run -d -p 127.0.0.1:80:3001 -v ~/Workspace/IdentityFramework/BioNode/:/bionode bionode_client`
 5. Once the container is running you may make changes to the source and they will be reflected in the container.
