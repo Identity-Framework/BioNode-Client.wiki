@@ -27,7 +27,7 @@ Each container will have an associated dockerfile which other developers/testers
 1. navigate to the `dev/clientcontainer/` directory of the source repo.
 2. Now that you are there you should execute `docker build -t <imagename> .` which will build the docker image.
 3. Now the docker image should have the BioNode client source code in it.
-4. Run the container by executing the following `sudo docker run -d -p 127.0.0.1:80:3001 -v ~/Workspace/IdentityFramework/BioNode/:/bionode bionode_client`
+4. Run the container by executing the following `sudo docker run -d -p 127.0.0.1:80:3001 -v /Path/To/BioNode/:/bionode imagename` where `imagename` is the name of the image generated in the previous step.
 5. Once the container is running you may make changes to the source and they will be reflected in the container.
 6. You can then access the web application in the browser by navigating to `https://localhost:80`.
 
